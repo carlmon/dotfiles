@@ -10,4 +10,5 @@ if status is-interactive
     alias ll='ls -lah'
     alias dig='dig +noall +answer'
     alias code='code-insiders'
+    alias ssh-keygen='ssh-keygen -t ecdsa -b 521'
 end
